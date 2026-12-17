@@ -14,20 +14,19 @@ Senior software engineer in Hyderabad, India. I build enterprise React Native an
 That work lives in private client repositories, so it isn't on this account. Before WaveMaker I worked in quality and test engineering on retail point-of-sale software at NCR (2021–22).
 
 ### Skills
-| Area | |
+| Area | Skills |
 |---|---|
 | Mobile and front end | React Native, Expo (iOS and Android builds and releases), JavaScript, WaveMaker low-code, Angular (through WaveMaker) |
 | Integration and identity | REST APIs, SSO with OAuth 2.0 + PKCE (Azure AD B2C), push notifications (FCM) |
 | Ways of working | Agentic engineering with Claude Code and Cursor, code review, small-team leadership, software testing (2021–22) |
 | Cloud and data | AWS (three certifications, below), Python and machine learning (M.Sc. coursework) |
-| From personal projects (2021–22) | React, Node.js with Express, MongoDB, GraphQL with Apollo, HTML and CSS |
 
 ### Selected personal projects
 Learning projects from 2021–22. The live ones still run.
 
 | Project | What it is | Live |
 |---|---|---|
-| [ExpenseTracker_MERN](https://github.com/danish-faisal/ExpenseTracker_MERN) | Full-stack expense tracker: React, Express REST API and MongoDB. Updated in 2026 with input validation, security headers, rate limits, API tests and CI | [demo](https://expense-tracker-mern-fullstack.onrender.com/) |
+| [ExpenseTracker_MERN](https://github.com/danish-faisal/ExpenseTracker_MERN) | Full-stack expense tracker: React, Express REST API and MongoDB. Updated in 2026 (agent-built under my direction) with input validation, security headers, rate limits, API tests and CI | [demo](https://expense-tracker-mern-fullstack.onrender.com/) |
 | [ReactNativeNewsApp](https://github.com/danish-faisal/ReactNativeNewsApp) | React Native and Expo news reader: categories, sources, search, dark mode, EAS builds | – |
 | [Contact_App](https://github.com/danish-faisal/Contact_App) | React contact manager with a json-server REST backend: full CRUD, routing, search | [demo](https://contact-app-with-jsonserver.netlify.app/) |
 | [movieinfo](https://github.com/danish-faisal/movieinfo) | Movie explorer in plain JavaScript on the TMDB API: genre filters, pagination, trailer overlay | [demo](https://danish-faisal.github.io/movieinfo/) |
@@ -36,7 +35,7 @@ Learning projects from 2021–22. The live ones still run.
 
 **M.Sc. capstone** (private repository): I specified and audited a coding-agent build of an electricity-market decision-support pipeline (test PR-AUC 0.83 vs a 0.30 baseline).
 
-**Open source:** merged contributions to two Hacktoberfest 2021 repositories ([#211](https://github.com/Hansajith98/hacktoberfest2021-Excluded/pull/211), [#39](https://github.com/mohmedikram/Hacktoberfest2022/pull/39)) and a UI update to the Mentro community blog ([#57](https://github.com/Mentro-Org/Mentro-Community-Blog/pull/57), 2022).
+**Open source:** two merged Hacktoberfest 2021 pull requests ([#211](https://github.com/Hansajith98/hacktoberfest2021-Excluded/pull/211), [#39](https://github.com/mohmedikram/Hacktoberfest2022/pull/39)) and a UI update to the Mentro community blog ([#57](https://github.com/Mentro-Org/Mentro-Community-Blog/pull/57), 2022).
 
 ### Certifications
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/94cd578c-5716-4e4a-864a-d4693c1bbea6) (2026)
