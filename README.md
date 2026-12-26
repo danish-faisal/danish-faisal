@@ -1,25 +1,27 @@
 ## Hi, I'm Danish Faisal
 
-Senior software engineer in Hyderabad, India. I build enterprise React Native and web apps, integrate them with REST APIs and single sign-on, lead small delivery teams, and work agent-first with approval gates and review.
+Senior software and solutions engineer in Hyderabad, India. I turn loose requirements into a design, connect apps to REST APIs and single sign-on, lead small delivery teams, and work with AI coding agents under human approval and review.
 
 ### Now
-**Senior Development Engineer at WaveMaker** (joined June 2022; current title since April 2025). I work in Professional Services, building apps for supply-chain and fintech software companies with their engineering teams.
+**Senior Development Engineer at WaveMaker** (joined June 2022; current title since April 2025). I work in Professional Services, inside the programmes of supply-chain and fintech software companies.
 
-- Led a four-person React Native team on a warehouse-operator app: planning, code review and status reporting.
-- Measured a warehouse picking screen loading in about 114 ms, down from about 1,280 ms, after a platform patch and metadata caching that the team implemented.
-- Sole platform engineer on a fintech programme for about six months: debugging, code review and setup help for up to 20 of its developers.
-- Integration and identity: REST integration, a reusable API error-handling component, and cross-app single sign-on with OAuth 2.0 + PKCE (Azure AD B2C).
-- Designed and managed the gated coding-agent workflow my team of six used to move five apps to a new platform version, including a reusable agent skill that teammates run.
+- Designed how a team of six migrates six React Native apps to a new platform version with AI coding agents and a reusable agent skill: people approve every push, browser tests come first, device tests last.
+- Found why release builds ignored every tap, by directing a coding agent through controlled rebuilds (0 of 11 taps working, then 11 of 11).
+- Turned 45 days of changing requirements into a configuration-driven design, co-led the portal that lets admins change forms without an app release, and implemented its Java services for login and API tokens.
+- Set up single sign-on across two apps (OAuth 2.0 with PKCE, Azure AD B2C), working in testing.
+- Led a four-person team on a warehouse-operator app: planning, code review, mentoring, customer status.
+- Was the only platform engineer in a fintech customer's team for six months and supported up to 20 of their developers.
 
 That work lives in private client repositories, so it isn't on this account. Before WaveMaker I worked in quality and test engineering on retail point-of-sale software at NCR (2021–22).
 
 ### Skills
 | Area | Skills |
 |---|---|
-| Mobile and front end | React Native, Expo (iOS and Android builds and releases), JavaScript, WaveMaker low-code, Angular (through WaveMaker) |
-| Integration and identity | REST APIs, SSO with OAuth 2.0 + PKCE (Azure AD B2C), push notifications (FCM) |
-| Ways of working | Agentic engineering with Claude Code and Cursor, code review, small-team leadership, software testing (2021–22) |
-| Cloud and data | AWS (three certifications, below), Python and machine learning (M.Sc. coursework) |
+| Integration and identity | REST and GraphQL APIs, OpenAPI (Swagger), SSO with OAuth 2.0 and PKCE (Azure AD B2C), push notifications (FCM) |
+| Apps | JavaScript, React Native, Expo (iOS and Android builds and releases), Java services (Spring-based platform), WaveMaker low-code, Angular (through WaveMaker) |
+| Ways of working | AI coding agents with human approval (Claude Code, Cursor), requirements and proofs of concept, code review, small-team leadership, testing |
+| Personal projects | React, Node.js, Express, MongoDB, Python |
+| Studied or certified | AWS (three certifications, below), Python, machine learning and databases (M.Sc. coursework) |
 
 ### Selected personal projects
 Learning projects from 2021–22. The live ones still run.
